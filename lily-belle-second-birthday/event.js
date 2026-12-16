@@ -14,7 +14,7 @@
     venueUrl: "https://funzyplayground.com/",
     waiverUrl: "https://funzyplayground.com/pages/liability-waiver",
     dressCode: "Little royals are welcome to dress up: princesses, dragons, fairies & knights!",
-    rsvpBy: "2026-12-01",
+    rsvpBy: "2027-01-02",
     hostName: "Hannah",
     hostPhone: "(661) 718-6474",
     signature: "Hannah, Gareth & Lily Belle",
